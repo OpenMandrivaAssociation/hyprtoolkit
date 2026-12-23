@@ -11,6 +11,8 @@ URL:            https://github.com/hyprwm/hyprtoolkit
 License:        BSD-3-Clause
 Group:		System/Libraries
 
+Patch0:		https://github.com/hyprwm/hyprtoolkit/commit/b656e92b0bc2e2b1cb16371d5844e544b337bf7d.patch
+
 BuildSystem:  cmake
 BuildOption:  --no-warn-unused-cli
 
