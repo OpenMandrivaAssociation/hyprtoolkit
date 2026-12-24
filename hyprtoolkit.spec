@@ -11,9 +11,6 @@ URL:            https://github.com/hyprwm/hyprtoolkit
 License:        BSD-3-Clause
 Group:		System/Libraries
 
-%patchlist
-https://github.com/hyprwm/hyprtoolkit/commit/b656e92b0bc2e2b1cb16371d5844e544b337bf7d.patch
-
 BuildSystem:  cmake
 BuildOption:  --no-warn-unused-cli
 
@@ -64,8 +61,9 @@ Requires:	%{libname} = %{EVRD}
 %description -n %{devname}
 Development files (Headers etc.) for %{name}.
 
-%prep
+%prep -a
 %autosetup -p1
+sed -i 's/return SPixelBuffer{/return Hyprtoolkit::SPixelBuffer{/' src/screencopy/WaylandScreencopyFrame.cpp
 
 %files
 %doc README.md
